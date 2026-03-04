@@ -1,0 +1,81 @@
+/* Body Dark Brown Gradient Background */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #2e1b0f, #4d2c19, #3a1f0d);
+  color: #fff;
+}
+
+/* Container */
+.container {
+  padding: 50px;
+  text-align: center;
+}
+
+/* Title */
+.title {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #f5d6a1; /* light gold */
+  text-shadow: 0 0 10px #f5d6a1, 0 0 20px #d99058;
+}
+
+/* Grid Layout */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Card */
+.card {
+  background: linear-gradient(145deg, #3b1f0f, #2a1208);
+  border-radius: 20px;
+  padding: 30px;
+  transition: all 0.5s ease;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6), 0 0 15px rgba(255, 215, 130, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover Animation + Glow */
+.card:hover {
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.7), 0 0 25px rgba(255, 215, 130, 0.5);
+}
+
+/* Avatar */
+.avatar-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #d99058; /* light brown/gold */
+  transition: 0.5s ease;
+}
+
+.card:hover .avatar {
+  transform: scale(1.15);
+  border-color: #f5d6a1; /* hover glow */
+}
+
+/* Card Text */
+.card h3 {
+  margin: 15px 0 10px;
+  font-size: 22px;
+  color: #f5d6a1;
+  text-shadow: 0 0 5px #f5d6a1, 0 0 10px #d99058;
+}
+
+.info {
+  font-size: 16px;
+  opacity: 0.85;
+  margin: 3px 0;
+  color: #e0b084; /* compatible brown */
+}
